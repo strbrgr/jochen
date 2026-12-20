@@ -1,4 +1,6 @@
 import { BuildDate } from "../components/build-date";
+import { ImageType, ImageWithCaption } from "../components/image-with-caption";
+import road_trip from "./road_trip.webp";
 
 export const metadata = {
   title: "Now | Jochen Stierberger",
@@ -18,6 +20,13 @@ Short notes about what I'm up to, listening to, and reading.
 #### What have I done recently?
 
 - Drove 2100 miles (Chicago - LA) over 2 days
+
+<ImageWithCaption
+  src={road_trip}
+  type={ImageType.Vertical}
+  alt="somewhere along I-44"
+  priority={false}
+/>
 
 #### Tunes
 
